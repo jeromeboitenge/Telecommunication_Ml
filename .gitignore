@@ -1,0 +1,32 @@
+# Python environment and package caches
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Dataset files and sensitive data
+/data/*.xlsx
+/data/*.csv
+/data/*.xls
+
+# Model artifacts and intermediate data
+*.pkl
+*.joblib
+*.sav
+*.h5
+*.model
+*.pickle
+
+# Notebook checkpoints and generated outputs
+.ipynb_checkpoints/
+outputs/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.log
+*.tmp
+*.swp
+.DS_Store
